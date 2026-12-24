@@ -38,6 +38,21 @@ pausa ni niveles.
 > Los logotipos que aparecen son los de `Material/`, marcas de terceros: ver
 > [limitaciones](#-lo-que-todavía-no-existe).
 
+## 📱 Capturas
+
+Fotogramas reales del juego, guardados sin modificar el código (SDL en modo `dummy`, sin marco de ventana). Un script enviaba los clics y las teclas.
+
+<table>
+  <tr>
+    <td align="center" valign="top"><img src="docs/screenshots/par-incorrecto.png" width="320" alt="Dos cartas distintas a la vista y 0 puntos" /><br /><sub>Par incorrecto: se ve un segundo y se oculta</sub></td>
+    <td align="center" valign="top"><img src="docs/screenshots/cinco-pares.png" width="320" alt="Cinco pares descubiertos y 100 puntos" /><br /><sub>Cinco pares descubiertos (100 puntos)</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="docs/screenshots/victoria.png" width="320" alt="Las 16 cartas descubiertas y el botón Ganaste. Jugar de nuevo" /><br /><sub>Victoria: los ocho pares descubiertos</sub></td>
+    <td align="center" valign="top"><img src="docs/screenshots/tiempo-agotado.png" width="320" alt="Cronómetro en 00:00 y botón Se acabo el tiempo. Reintentar" /><br /><sub>Derrota al agotarse los 3 minutos</sub></td>
+  </tr>
+</table>
+
 ## ✨ Características
 
 | Característica | Detalle |
