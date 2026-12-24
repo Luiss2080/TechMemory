@@ -10,9 +10,10 @@
   <p>
     <a href="#-inicio-rápido">Inicio rápido</a> ·
     <a href="#-características">Características</a> ·
-    <a href="#%EF%B8%8F-arquitectura">Arquitectura</a> ·
+    <a href="#️-arquitectura">Arquitectura</a> ·
     <a href="#-pruebas">Pruebas</a> ·
-    <a href="#-lo-que-todavía-no-existe">Limitaciones</a>
+    <a href="#-lo-que-todavía-no-existe">Limitaciones</a> ·
+    <a href="#-contribuir">Contribuir</a>
   </p>
 </div>
 
@@ -38,7 +39,7 @@ pausa ni niveles.
 > Los logotipos que aparecen son los de `Material/`, marcas de terceros: ver
 > [limitaciones](#-lo-que-todavía-no-existe).
 
-## 📱 Capturas
+### 📱 Más capturas
 
 Fotogramas reales del juego, guardados sin modificar el código (SDL en modo `dummy`, sin marco de ventana). Un script enviaba los clics y las teclas.
 
@@ -125,6 +126,11 @@ archivos de `Material/` existan con las mayúsculas exactas. Sin pantalla/sonido
 `.github/workflows/ci.yml` ejecuta lo mismo en Python 3.10 y 3.12. Las pruebas
 **no** cubren el dibujado ni la interacción real con el ratón.
 
+## 🔒 Seguridad
+
+- Juego local sin cuentas y sin conexión a internet.
+- No guarda datos personales.
+
 ## 🚧 Lo que todavía no existe
 
 - **Logotipos de terceros:** las imágenes representan marcas de terceros (C++,
@@ -140,6 +146,10 @@ archivos de `Material/` existan con las mayúsculas exactas. Sin pantalla/sonido
 - Tablero y duración fijos en el código (no configurables).
 - Sin menú, sin pausa, sin contador de movimientos, sin ranking ni guardado de resultados.
 - La ventana usa la fuente "Arial black" del sistema; si no existe, Pygame usa una de reemplazo.
+
+## 🤝 Contribuir
+
+¡Las contribuciones son bienvenidas! Para errores o ideas, abre un [issue](../../issues/new). Para cambios de código, haz un fork, crea una rama y envía un pull request explicando qué cambia y cómo lo probaste.
 
 ## 📄 Licencia
 
